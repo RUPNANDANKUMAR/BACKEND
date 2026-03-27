@@ -1,0 +1,14 @@
+.edit {
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.edit input {
+    width:500px;
+    border-radius: 5px;
+}
+
+.edit button{
+    background-color:red;
+}

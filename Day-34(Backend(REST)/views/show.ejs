@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Route</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+    <h2>Here is your post !</h2>
+    <h2>id is : <%= post.id %> </h2>
+    <div class="post">
+        <h2>title is : <%= post.title %> </h2>
+        <h2>content is <%= post.content %> </h2>
+
+        <br>
+
+        <a href="http://localhost:3000/posts/<%=post.id%>">See in Detail</a>
+
+    </div>
+</body>
+</html>

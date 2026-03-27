@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Post : <% post.id %></p>
+    <div method="post">
+        <h2>id : <%= post.id %> </h2>
+        <h2>username : <%= post.username %> </h2>
+        <img src="<%= post.profileImage %>">
+        <br>
+        <a href="<%= post.imageUrl %>">ImageUrl</a>
+        <br>
+        <p>Caption : <%= post.caption %> </p>
+        <p>likes : <%= post.likes %> </p>
+        <p>Created at : <%= post.createdAt %> </p>
+    </div>
+</body>
+</html>

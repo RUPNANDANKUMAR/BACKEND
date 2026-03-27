@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>facebook</title>
+
+    <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+    <h1>This page belongs to @ <%= data.name %> </h1>
+    <p>followers : <%= data.followers %></p>
+    <p>following : <%= data.following %></p>
+
+    <% for (let post of data.posts) { %>
+        <img src="<%= post.image %>" alt="post image" width="200" height="200">
+        <p>Likes: <%= post.likes %></p>
+        <p>Comments: <%= post.comments %></p>
+    <% } %>
+ 
+</body>
+</html>
